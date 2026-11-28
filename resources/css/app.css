@@ -1,0 +1,185 @@
+/* Hallmark · checked: 2026-11-23 · genre: app (inferred) · scope: app + marketing
+ * floor: 0 FAIL · fixed: 2a, 3, 7, 8, 15, 22, 26a, 27, 29, 34, 42, 48, 54, 63, 64, 67, 74, 75
+ * shape: app screen · idea: the report is the interface · accent: emerald signal
+ * built: the project · redesign: full · v2.0.0
+ * dropped: fake "Alatau Capital · 2026" hero preview, eyebrow badge, blurred orbs, icon-step cards, feature cards, closing email band
+ *   · invented metrics and generated tells; replaced by a real published report and a ledger layout
+ */
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    /* Type: One family for the tool, mono only for figures and formulas. */
+    --font-sans: 'Onest', ui-sans-serif, system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+    /* Paper and ink are tinted toward the same cool hue, never pure. */
+    --color-canvas: oklch(97.4% 0.006 250);
+    --color-paper: oklch(98.6% 0.004 250);
+    --color-paper-2: oklch(95.4% 0.009 250);
+    --color-paper-3: oklch(92.4% 0.012 250);
+    --color-line: oklch(89% 0.012 250);
+    --color-rule: oklch(89% 0.012 250);
+
+    --color-ink-50: oklch(96.2% 0.007 250);
+    --color-ink-100: oklch(93.4% 0.010 250);
+    --color-ink-200: oklch(88.2% 0.014 250);
+    --color-ink-300: oklch(70% 0.022 250);
+    --color-ink-400: oklch(58% 0.028 250);
+    --color-ink-500: oklch(49% 0.032 250);
+    --color-ink-600: oklch(40% 0.034 250);
+    --color-ink-700: oklch(32% 0.036 250);
+    --color-ink-800: oklch(25% 0.036 250);
+    --color-ink-900: oklch(20% 0.034 250);
+    --color-ink-950: oklch(14% 0.030 250);
+
+    /* One accent: a deep emerald that carries paper text at 5:1. */
+    --color-accent-50: oklch(96.6% 0.016 163);
+    --color-accent-100: oklch(92.4% 0.040 163);
+    --color-accent-200: oklch(85.2% 0.072 163);
+    --color-accent-300: oklch(76.4% 0.104 163);
+    --color-accent-400: oklch(66.6% 0.126 163);
+    --color-accent-500: oklch(58.2% 0.136 163);
+    --color-accent-600: oklch(50.8% 0.132 163);
+    --color-accent-700: oklch(43.2% 0.118 163);
+    --color-accent-800: oklch(35.2% 0.098 163);
+    --color-accent-900: oklch(28.4% 0.078 163);
+    --color-accent-950: oklch(20.4% 0.056 163);
+
+    --color-focus: oklch(58.2% 0.166 163);
+
+    /* Secondary information, warnings and destructive states are semantic only. */
+    --color-info-50: oklch(96.4% 0.014 245);
+    --color-info-100: oklch(92.6% 0.030 245);
+    --color-info-200: oklch(85.4% 0.056 245);
+    --color-info-500: oklch(58% 0.112 245);
+    --color-info-600: oklch(49% 0.104 245);
+    --color-info-700: oklch(40% 0.090 245);
+
+    --color-warning-50: oklch(97% 0.022 82);
+    --color-warning-100: oklch(93.2% 0.052 82);
+    --color-warning-200: oklch(86.4% 0.092 82);
+    --color-warning-500: oklch(70% 0.142 82);
+    --color-warning-600: oklch(57% 0.128 82);
+    --color-warning-700: oklch(46% 0.104 82);
+
+    --color-danger-50: oklch(96.6% 0.018 25);
+    --color-danger-100: oklch(92.4% 0.044 25);
+    --color-danger-200: oklch(85.2% 0.084 25);
+    --color-danger-500: oklch(59% 0.192 25);
+    --color-danger-600: oklch(51% 0.184 25);
+    --color-danger-700: oklch(43% 0.164 25);
+}
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+        overflow-x: clip;
+    }
+
+    body {
+        @apply bg-canvas text-ink-900 antialiased;
+        overflow-x: clip;
+        text-rendering: optimizeLegibility;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4 {
+        text-wrap: balance;
+        overflow-wrap: break-word;
+        min-width: 0;
+    }
+
+    p {
+        text-wrap: pretty;
+    }
+
+    /* Pressed controls move by a hair, so the surface feels clickable. */
+    :where(a, button, [role='button'], summary, input[type='checkbox'], input[type='radio']):active:not(:disabled) {
+        transform: translateY(0.5px);
+    }
+
+    /* The ring appears at once; it never fades. */
+    :focus-visible {
+        outline: 2px solid var(--color-focus);
+        outline-offset: 2px;
+    }
+
+    ::selection {
+        background-color: var(--color-accent-200);
+        color: var(--color-ink-950);
+    }
+
+    [x-cloak] {
+        display: none !important;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+        html {
+            scroll-behavior: auto;
+        }
+
+        *,
+        *::before,
+        *::after {
+            animation-duration: 0.01ms !important;
+            animation-iteration-count: 1 !important;
+            transition-duration: 0.01ms !important;
+            scroll-behavior: auto !important;
+        }
+    }
+}
+
+@layer utilities {
+    /* One page shell: every header, main and footer aligns to this width. */
+    .shell {
+        width: 100%;
+        max-width: 90rem;
+        margin-inline: auto;
+        padding-inline: 1rem;
+    }
+
+    @media (min-width: 640px) {
+        .shell {
+            padding-inline: 1.5rem;
+        }
+    }
+
+    @media (min-width: 1024px) {
+        .shell {
+            padding-inline: 2rem;
+        }
+    }
+
+    .num {
+        font-family: var(--font-mono);
+        font-variant-numeric: tabular-nums;
+        font-feature-settings: 'tnum' 1;
+    }
+
+    .scrollbar-thin {
+        scrollbar-width: thin;
+        scrollbar-color: var(--color-ink-300) transparent;
+    }
+
+    .scrollbar-thin::-webkit-scrollbar {
+        height: 8px;
+        width: 8px;
+    }
+
+    .scrollbar-thin::-webkit-scrollbar-thumb {
+        background-color: var(--color-ink-300);
+        border-radius: 9999px;
+    }
+
+    .ledger-grid {
+        background-image: linear-gradient(var(--color-rule) 1px, transparent 1px);
+        background-size: 100% 2.25rem;
+    }
+}

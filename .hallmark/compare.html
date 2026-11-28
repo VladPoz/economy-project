@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FinReports redesign · before / after</title>
+    <style>
+        :root {
+            color-scheme: light;
+            --canvas: #f6f8f9;
+            --paper: #fbfcfc;
+            --ink: #1f2f3a;
+            --muted: #5d6b76;
+            --rule: #d9dee2;
+            --accent: #0f7a58;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background: var(--canvas);
+            color: var(--ink);
+            font: 15px/1.6 ui-sans-serif, system-ui, sans-serif;
+        }
+
+        header, main, footer { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+        header { padding-top: 48px; }
+        h1 { margin: 0; font-size: 34px; letter-spacing: -0.03em; }
+        .lede { max-width: 60ch; color: var(--muted); margin: 10px 0 0; }
+        .meta { display: flex; flex-wrap: wrap; gap: 8px 20px; margin-top: 18px; font-size: 13px; color: var(--muted); }
+        .meta b { color: var(--ink); font-weight: 600; }
+
+        section { border-top: 1px solid var(--rule); padding: 28px 0 36px; margin-top: 28px; }
+        h2 { margin: 0 0 4px; font-size: 19px; letter-spacing: -0.01em; }
+        .note { margin: 0 0 18px; color: var(--muted); font-size: 13px; max-width: 70ch; }
+
+        .pair { display: grid; gap: 20px; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        figure { margin: 0; border: 1px solid var(--rule); background: var(--paper); }
+        figure img { display: block; width: 100%; height: auto; }
+        figcaption { padding: 10px 12px; font-size: 12px; color: var(--muted); border-top: 1px solid var(--rule); }
+        .before { display: grid; place-items: center; min-height: 260px; padding: 24px; text-align: center; color: var(--muted); font-size: 13px; }
+
+        footer { border-top: 1px solid var(--rule); padding: 20px 24px 56px; color: var(--muted); font-size: 12px; }
+
+        @media (max-width: 760px) {
+            .pair { grid-template-columns: 1fr; }
+            h1 { font-size: 26px; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>FinReports · redesign</h1>
+        <p class="lede">The report is the interface: hairline rules, period columns, tabular figures. The product keeps every route, form, field, handler and translation; the visual system and composition changed.</p>
+        <div class="meta">
+            <span><b>Depth</b> full</span>
+            <span><b>Scope</b> app + marketing</span>
+            <span><b>Type</b> Onest / JetBrains Mono</span>
+            <span><b>Accent</b> emerald signal</span>
+            <span><b>Stamp</b> resources/css/app.css</span>
+        </div>
+    </header>
+
+    <main>
+        <section>
+            <h2>Landing</h2>
+            <p class="note">The hero now shows a real published report with its own formulas and figures. The fake preview, eyebrow badge, blurred orbs, icon-step cards and closing email band are gone.</p>
+            <div class="pair">
+                <figure>
+                    <div class="before">Before screenshots were not captured: the environment had no working headless browser when the run started.</div>
+                    <figcaption>Before · 1440</figcaption>
+                </figure>
+                <figure>
+                    <img src="after/landing.png" alt="Redesigned landing page at 1440 pixels">
+                    <figcaption>After · 1440</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Workshop</h2>
+            <p class="note">A ledger index instead of a card grid: one hairline per report, actions reduced to opening or importing.</p>
+            <div class="pair">
+                <figure>
+                    <div class="before">Before unavailable.</div>
+                    <figcaption>Before · 1440</figcaption>
+                </figure>
+                <figure>
+                    <img src="after/workshop.png" alt="Redesigned workshop index at 1440 pixels">
+                    <figcaption>After · 1440</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Workshop report</h2>
+            <p class="note">The report table leads; statistics and author sit in a hairline side column.</p>
+            <div class="pair">
+                <figure>
+                    <div class="before">Before unavailable.</div>
+                    <figcaption>Before · 1440</figcaption>
+                </figure>
+                <figure>
+                    <img src="after/workshop-show.png" alt="Redesigned public report at 1440 pixels">
+                    <figcaption>After · 1440</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Dashboard and reports</h2>
+            <p class="note">Stat cards lose their icon tiles; the recent list becomes a ledger table. The reports index is one scannable table, not four action icons per card.</p>
+            <div class="pair">
+                <figure>
+                    <div class="before">Before unavailable.</div>
+                    <figcaption>Before · 1440</figcaption>
+                </figure>
+                <figure>
+                    <img src="after/dashboard.png" alt="Redesigned dashboard at 1440 pixels">
+                    <figcaption>After · dashboard · 1440</figcaption>
+                </figure>
+            </div>
+            <div class="pair" style="margin-top: 20px;">
+                <figure>
+                    <div class="before">Before unavailable.</div>
+                    <figcaption>Before · 1440</figcaption>
+                </figure>
+                <figure>
+                    <img src="after/reports.png" alt="Redesigned reports index at 1440 pixels">
+                    <figcaption>After · reports · 1440</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Builder</h2>
+            <p class="note">The spreadsheet is the screen: settings fold away, the grid takes the full width, formulas stay visible under their inputs.</p>
+            <div class="pair">
+                <figure>
+                    <div class="before">Before unavailable.</div>
+                    <figcaption>Before · 1440</figcaption>
+                </figure>
+                <figure>
+                    <img src="after/builder.png" alt="Redesigned report builder at 1440 pixels">
+                    <figcaption>After · 1440</figcaption>
+                </figure>
+            </div>
+        </section>
+
+        <section>
+            <h2>Mobile</h2>
+            <p class="note">The top bar collapses into a disclosure; the landing hero and the report preview stay within the viewport.</p>
+            <div class="pair">
+                <figure>
+                    <div class="before">Before unavailable.</div>
+                    <figcaption>Before · 390</figcaption>
+                </figure>
+                <figure>
+                    <img src="after/landing-mobile.png" alt="Redesigned landing page at 390 pixels">
+                    <figcaption>After · 390</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        Recorded from the local application. Screenshots: <code>.hallmark/after/</code>. Static lint: 0 FAIL, 0 REFLEX, 0 WARN across the rendered pages.
+    </footer>
+</body>
+</html>

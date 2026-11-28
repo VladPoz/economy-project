@@ -1,0 +1,28 @@
+<?php
+
+return array (
+  'failed' => 'These credentials do not match our records.',
+  'password' => 'Password',
+  'throttle' => 'Too many login attempts. Please try again in :seconds seconds.',
+  'login_title' => 'Log in',
+  'login_subtitle' => 'Get back to your financial reports.',
+  'register_title' => 'Create an account',
+  'register_subtitle' => 'Sign up for free and build your first report.',
+  'name' => 'Name',
+  'email' => 'Email',
+  'password_confirmation' => 'Confirm password',
+  'remember' => 'Remember me',
+  'forgot' => 'Forgot your password?',
+  'login' => 'Log in',
+  'register' => 'Sign up',
+  'no_account' => 'No account yet?',
+  'have_account' => 'Already have an account?',
+  'reset_title' => 'Reset password',
+  'reset_subtitle' => 'Enter your email and we will send a recovery link.',
+  'send_link' => 'Send link',
+  'back_to_login' => 'Back to login',
+  'new_password' => 'New password',
+  'confirm_new_password' => 'Confirm new password',
+  'reset_button' => 'Update password',
+  'logged_out' => 'You have been logged out.',
+);
