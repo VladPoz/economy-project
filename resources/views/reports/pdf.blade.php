@@ -40,7 +40,11 @@
 
         .header-table {
             width: 100%;
+<<<<<<< HEAD
             border-collapse: collapse;
+=======
+            border-collapse: collapse
+>>>>>>> 7351841 (03.12.26 fixed UI)
         }
 
         .header-table td {
@@ -49,6 +53,7 @@
         }
 
         .brand {
+<<<<<<< HEAD
             font-size: 16px;
             font-weight: bold;
             color: #1b2a34;
@@ -67,6 +72,32 @@
             font-size: 12px;
             font-weight: bold;
             margin-right: 6px;
+=======
+            display: inline-flex;
+            align-items: center;
+            gap: 9px;
+
+            font-size: 16px;
+            font-weight: 700;
+            letter-spacing: -0.3px;
+            color: #1b2a34;
+        }
+
+        .brand-mark {
+            transform: translate(0, 50%);
+            display: inline-block;
+            box-sizing: border-box;
+
+            padding: 6px 10px;
+
+            border-radius: 7px;
+            background: #0f7a58;
+            color: #fff;
+
+            font-size: 14px;
+            font-weight: 700;
+            line-height: 1;
+>>>>>>> 7351841 (03.12.26 fixed UI)
         }
 
         .company {

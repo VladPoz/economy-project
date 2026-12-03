@@ -1,5 +1,9 @@
 <x-layouts.app :title="__('reports.create_title')">
+<<<<<<< HEAD
     <div class="max-w-3xl">
+=======
+    <div>
+>>>>>>> 7351841 (03.12.26 fixed UI)
         <a href="{{ route('reports.index') }}" class="inline-flex items-center gap-1.5 text-sm font-medium text-ink-600 hover:text-ink-800">
             <x-ui.icon name="chevron-left" class="h-4 w-4" />
             {{ __('builder.back') }}

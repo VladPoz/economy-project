@@ -30,7 +30,11 @@
         @else
             <div class="divide-y divide-rule border-y border-rule">
                 @foreach ($recent as $complaint)
+<<<<<<< HEAD
                     <div class="flex flex-wrap items-center gap-4 py-3.5">
+=======
+                    <div class="flex flex-wrap items-center gap-4 py-3.5 px-5">
+>>>>>>> 7351841 (03.12.26 fixed UI)
                         <div class="min-w-0 flex-1">
                             <p class="truncate text-sm font-semibold text-ink-900">
                                 {{ $complaint->report?->title ?? __('admin.deleted') }}
