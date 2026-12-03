@@ -18,13 +18,13 @@ class DatabaseSeeder extends Seeder
         $service = app(ReportService::class);
 
         $admin = User::factory()->create([
-            'name' => 'Айгүл Нұрланова',
+            'name' => 'Admin',
             'email' => 'admin@finreports.kz',
-            'password' => 'password',
+            'password' => 'admin_password_finreports',
             'is_admin' => true,
             'locale' => 'kk',
             'company' => 'FinReports',
-            'bio' => 'Платформа әкімшісі.',
+            'bio' => 'Платформа FinReports.',
         ]);
 
         $users = collect([

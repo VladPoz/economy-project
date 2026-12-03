@@ -72,7 +72,7 @@ Route::middleware(['auth', 'admin'])->prefix('admin')->name('admin.')->group(fun
 
     Route::get('/reports', [Admin\ReportController::class, 'index'])->name('reports.index');
     Route::patch('/reports/{report}/hide', [Admin\ReportController::class, 'hide'])->name('reports.hide');
-    Route::patch('/reports/{report}/unhide', [Admin\ReportController::class, 'unhide'])->name('reports.unhide');
+    Route::patch('`/reports`/{report}/unhide', [Admin\ReportController::class, 'unhide'])->name('reports.unhide');
     Route::delete('/reports/{report}', [Admin\ReportController::class, 'destroy'])->name('reports.destroy');
     Route::patch('/reports/{report}/restore', [Admin\ReportController::class, 'restore'])->name('reports.restore');
 

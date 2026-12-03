@@ -61,9 +61,6 @@
         }
 
         .brand-mark {
-            display: inline-block;
-            width: 22px;
-            height: 22px;
             line-height: 22px;
             text-align: center;
             border-radius: 6px;
@@ -72,15 +69,9 @@
             font-size: 12px;
             font-weight: bold;
             margin-right: 6px;
-=======
-            display: inline-flex;
             align-items: center;
             gap: 9px;
-
-            font-size: 16px;
-            font-weight: 700;
             letter-spacing: -0.3px;
-            color: #1b2a34;
         }
 
         .brand-mark {
